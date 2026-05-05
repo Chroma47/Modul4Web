@@ -1,0 +1,183 @@
+/* ========== TAG SELECTOR ========== */
+body {
+    background-color: #f0f2f5;  /* NAMED COLOR = greyish background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* ========== CLASS SELECTOR ========== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.title {
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.product-card {
+    width: 300px;
+    /* CSS Gradient Background (bukan solid) */
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    /* BORDER dengan style DOTTED ditambah border-radius */
+    border: 3px dotted #3498db;
+    border-radius: 20px;
+    padding: 20px;
+    /* BOX SHADOW untuk efek kedalaman (bonus) */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.product-image {
+    margin-bottom: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+}
+
+.product-image img:hover {
+    transform: scale(1.05);
+}
+
+/* ========== CLASS SELECTOR untuk harga ========== */
+.price {
+    color: #e74c3c;  /* NAMED COLOR */
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+    padding: 5px;
+    background-color: rgba(231, 76, 60, 0.1);  /* RGBA COLOR */
+    border-radius: 10px;
+}
+
+.description {
+    color: #7f8c8d;
+    font-size: 13px;
+}
+
+.buy-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.buy-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* ========== ID SELECTOR (untuk nama produk) ========== */
+#product1-name {
+    color: #2c3e50;
+    font-size: 1.5em;
+    margin: 15px 0 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#product2-name {
+    color: #2c3e50;
+    font-size: 1.5em;
+    margin: 15px 0 10px;
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#product3-name {
+    color: #2c3e50;
+    font-size: 1.5em;
+    margin: 15px 0 10px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ========== GROUPING SELECTOR ========== */
+h1, .title, .product-card {
+    margin: 0 auto;
+}
+
+.price, .buy-btn {
+    font-weight: bold;
+}
+
+.product-image, .product-card {
+    position: relative;
+}
+
+/* ========== MEDIA QUERY untuk responsive ========== */
+@media (max-width: 768px) {
+    .product-grid {
+        gap: 20px;
+    }
+    
+    .product-card {
+        width: 260px;
+    }
+    
+    h1 {
+        font-size: 1.8em;
+    }
+}
+
+@media (max-width: 600px) {
+    .product-card {
+        width: 90%;
+    }
+    
+    .container {
+        padding: 10px;
+    }
+}
